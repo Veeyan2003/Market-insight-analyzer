@@ -1,0 +1,17 @@
+[
+    {
+      "id": 1,
+      "text": "The subscription is way too expensive for what it offers. I'm cancelling.",
+      "ground_truth": {"sentiment": "Negative", "category": "Pricing"}
+    },
+    {
+      "id": 2,
+      "text": "Oh great, another update that breaks the login screen. Just what I wanted.",
+      "ground_truth": {"sentiment": "Negative", "category": "UI/UX"}
+    },
+    {
+      "id": 3,
+      "text": "I love how fast the search results are now. Huge improvement!",
+      "ground_truth": {"sentiment": "Positive", "category": "Performance"}
+    }
+  ]
